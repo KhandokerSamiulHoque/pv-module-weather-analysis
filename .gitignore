@@ -1,0 +1,9 @@
+# Data and run outputs stay out of git; see data/README.md
+data/*
+!data/README.md
+results/notebook/
+src/__pycache__/
+.ipynb_checkpoints/
+.env
+*.key
+kaggle.json

@@ -1,0 +1,8 @@
+# Pinned versions are the ones printed by the Colab run on 2026-10-24.
+tensorflow==2.21.0
+keras==3.13.2
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
