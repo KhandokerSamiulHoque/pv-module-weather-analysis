@@ -11,4 +11,8 @@ A 2026 reanalysis of the same data, with held-out days and month-level confidenc
 - `accuracy.png`: model accuracy summary
 
 ## Run
-Open the notebook in Jupyter or Google Colab with the CSV files in the same folder. It needs `pandas`, `numpy`, `matplotlib`, `scikit-learn` and `tensorflow`.
+The notebook was written for Google Colab. It mounts Google Drive and reads every CSV from `/content/gdrive/My Drive/ML/ALL/` (the `drive_path` and `folder_path` variables), and it saves the plots back to that folder. It needs `pandas`, `numpy`, `matplotlib`, `seaborn`, `scikit-learn` and `tensorflow`.
+
+It does not run end to end as it is. One loading cell reads `<Month>_train.csv` and `<Month>_test.csv` for November to March, and a later one reads `only_<Month>_train.csv` and `only_<Month>_test.csv` for the same five months. Only the four `only_<Month>_train.csv` files for December to March are in this repo. The test files, the `<Month>_train.csv` files and `only_November_train.csv` are not.
+
+The monthly training and held-out CSVs, with a reanalysis script that runs end to end, are in [pv-current-estimation](https://github.com/KhandokerSamiulHoque/pv-current-estimation).
